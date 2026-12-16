@@ -49,6 +49,12 @@ To be included in this list, the framework should captivate users' interest. We 
 - **Maintain an active repository** with at least one event (comment, issue, PR) in the last month
 - The framework must use the **Node.js** HTTP module
 
+> [!NOTE]
+> We do not benchmark frameworks built on [uWebSockets.js](https://github.com/uNetworking/uWebSockets.js) (uws), nor
+> frameworks that ship with or depend on it, even if they can fall back to `node:http`. uws is not the Node.js HTTP
+> module: it is a native HTTP server that replaces Node.js' networking stack, so it measures something different from
+> what these benchmarks are designed to compare.
+
 # Usage
 
 Clone this repo. Then
