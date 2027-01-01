@@ -48,7 +48,7 @@
     "@trpc/server": "^11.1.0",
     "@whatwg-node/server": "^0.13.0",
     "0http": "^5.0.1",
-    "autocannon": "^8.0.0",
+    "autocannon": "^9.0.0",
     "autocannon-compare": "^0.4.0",
     "benchmark": "^2.1.4",
     "chalk": "^5.2.0",
